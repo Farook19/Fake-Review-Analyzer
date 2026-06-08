@@ -1,5 +1,4 @@
-# TruthLens — Fake Review Detection System
-### Major Project | Course: B22CI0605 | 6th Semester
+
 
 ---
 
@@ -171,7 +170,4 @@ Batch summary includes a `duplicates` count.
 - **Fonts:** Space Grotesk, JetBrains Mono
 
 ---
-
-## Team
-- Course: B22CI0605 — Major Project (6th Semester)
 - Domain: Artificial Intelligence & Natural Language Processing
