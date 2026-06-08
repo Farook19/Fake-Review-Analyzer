@@ -1,8 +1,0 @@
-emoji block starts at line index: 594
-line 594: quotes=0 len=10
-line 595: quotes=2 len=138
-  inner quotes (should be 0): 0
-  emoji chars in line: 18
-line 596: quotes=6 len=61
-line 597: quotes=0 len=5
-line 598: quotes=0 len=13
